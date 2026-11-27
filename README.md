@@ -1,49 +1,78 @@
-## 👋 Olá! Eu sou Daniel Jesus
+<h1 align="center">Olá, eu sou o Daniel Jesus 👋</h1>
 
-Sou formado em **Tecnologia da Informação** e atualmente trabalho com **suporte de TI**. Estou em transição de carreira para a área de desenvolvimento e focado no aprendizado de **Python** e fundamentos da programação.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=520&lines=Profissional+de+TI;Em+transi%C3%A7%C3%A3o+para+Desenvolvimento;Apaixonado+por+Python+e+Automa%C3%A7%C3%A3o" alt="Typing SVG" />
+</p>
 
-### 🚀 Em busca de evolução constante
-
-- 🎓 Formação: Tecnologia da Informação  
-- 💼 Atuação atual: Suporte técnico em TI  
-- 🐍 Estudando: Python, lógica de programação e desenvolvimento web  
-- 📚 Interesses: Desenvolvimento backend, automação e ciência de dados  
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/DanielJesuss">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=DanielJesuss&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielJesuss&layout=compact&langs_count=7&theme=dark"/>
-  </a>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Foco-Backend-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Aprendendo_todo_dia-2ea44f?style=for-the-badge" />
+</p>
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## 🧑‍💻 Sobre mim
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS3" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Visual Studio" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg">
-</div>
+Sou formado em **Tecnologia da Informação** e atuo há alguns anos com **TI e suporte técnico**, resolvendo problemas reais de usuários e infraestrutura. Agora estou direcionando essa bagagem para o **desenvolvimento de software**, com foco em **Python**, **backend** e **automação**.
+
+- 🎓 **Formação:** Tecnologia da Informação
+- 💼 **Atuação:** Suporte / Analista de TI
+- 🌱 **Estudando:** Python, lógica de programação, desenvolvimento web
+- 🎯 **Objetivo:** Atuar como desenvolvedor backend
+- 💡 **Interesses:** Backend, automação de processos e ciência de dados
 
 ---
 
-### 📱 Conecte-se comigo
+## 🛠️ Tecnologias e ferramentas
 
-<div>
-  <a href="https://instagram.com/danieljesusss_" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
+<p>
+  <img alt="Python" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />
+  <img alt="HTML5" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
+  <img alt="CSS3" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
+  <img alt="JavaScript" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" />
+  <img alt="Git" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" />
+  <img alt="GitHub" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" />
+  <img alt="Visual Studio" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" />
+</p>
+
+---
+
+## 🎯 Foco atual
+
+| Área | O que estou praticando |
+| --- | --- |
+| 🐍 Python | Fundamentos, estruturas de dados, scripts de automação |
+| 🌐 Web | HTML, CSS e JavaScript básico |
+| 🧩 Lógica | Resolução de problemas e boas práticas de código |
+| 🔧 Ferramentas | Git e GitHub no dia a dia |
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=DanielJesuss&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielJesuss&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img alt="Streak" src="https://streak-stats.demolab.com?user=DanielJesuss&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📫 Vamos conversar?
+
+<p>
   <a href="https://www.linkedin.com/in/daniel-jesus-do-nascimento-460a1023a/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://wa.me/5511986429427" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+  <a href="https://instagram.com/danieljesusss_" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-</div>
+</p>
+
+<p align="center">
+  <i>"Cada linha de código é um passo a mais na evolução." 🚀</i>
+</p>
