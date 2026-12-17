@@ -62,7 +62,7 @@ Sou formado em **Tecnologia da Informação** e atuo há alguns anos com **TI e 
 
 ---
 
-## 📫 Vamos conversar?
+## 📫 Meus contatos
 
 <p>
   <a href="https://www.linkedin.com/in/daniel-jesus-do-nascimento-460a1023a/" target="_blank">
@@ -70,6 +70,9 @@ Sou formado em **Tecnologia da Informação** e atuo há alguns anos com **TI e 
   </a>
   <a href="https://instagram.com/danieljesusss_" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+    <a href="daniel.jesus_ti@hotmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/email-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
