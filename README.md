@@ -72,7 +72,7 @@ Sou formado em **Tecnologia da Informação** e atuo há alguns anos com **TI e 
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
     <a href="daniel.jesus_ti@hotmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/email-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/email-E4405F?style=for-the-badge&logo=emailm&logoColor=white" />
   </a>
 </p>
 
